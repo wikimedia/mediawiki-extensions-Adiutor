@@ -46,7 +46,7 @@ class NotifierHandlerTest extends MediaWikiIntegrationTestCase {
 	private RevisionLookup $revisionLookup;
 	private NotificationService $notifications;
 
-	public function provideRunTestData(): array {
+	public static function provideRunTestData(): array {
 		return [
 			'valid notification' => [
 				'TestUser',

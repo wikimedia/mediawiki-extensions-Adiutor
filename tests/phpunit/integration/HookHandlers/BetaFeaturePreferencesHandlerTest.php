@@ -31,7 +31,7 @@ use User;
  */
 class BetaFeaturePreferencesHandlerTest extends MediaWikiIntegrationTestCase {
 
-	public function providePreferences(): array {
+	public static function providePreferences(): array {
 		return [
 			[ 'adiutor-beta-feature-enable', false, true ],
 			[ 'adiutor-beta-feature-enable', true, false ],
